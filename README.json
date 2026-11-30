@@ -21,7 +21,7 @@
                 "open_issues": 136,
                 "owner": "xyflow",
                 "repo": "xyflow",
-                "stars": 39200,
+                "stars": 39212,
                 "topics": [
                   "flowchart",
                   "graph",
@@ -56,7 +56,7 @@
                 "open_issues": 136,
                 "owner": "xyflow",
                 "repo": "xyflow",
-                "stars": 39200,
+                "stars": 39212,
                 "topics": [
                   "flowchart",
                   "graph",
@@ -91,7 +91,7 @@
                 "open_issues": 9,
                 "owner": "retejs",
                 "repo": "rete",
-                "stars": 12325,
+                "stars": 12326,
                 "topics": [
                   "dataflow-programming",
                   "flow-based-programming",
@@ -119,7 +119,7 @@
                 "open_issues": 2,
                 "owner": "jacomyal",
                 "repo": "sigma.js",
-                "stars": 12256,
+                "stars": 12260,
                 "topics": [
                   "data-visualization",
                   "graph",
@@ -148,7 +148,7 @@
                 "open_issues": 59,
                 "owner": "alyssaxuu",
                 "repo": "flowy",
-                "stars": 12151,
+                "stars": 12153,
                 "topics": [
                   "diagrams",
                   "drag-and-drop",
@@ -180,7 +180,7 @@
                 "open_issues": 150,
                 "owner": "jagenjo",
                 "repo": "litegraph.js",
-                "stars": 8194,
+                "stars": 8195,
                 "topics": [
                   "blueprints",
                   "canvas2d",
@@ -245,10 +245,10 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-11-13T06:51:10Z",
-                "open_issues": 162,
+                "open_issues": 163,
                 "owner": "antvis",
                 "repo": "X6",
-                "stars": 6774,
+                "stars": 6775,
                 "topics": [
                   "antv",
                   "dag",
@@ -284,7 +284,7 @@
                 "open_issues": 171,
                 "owner": "alibaba",
                 "repo": "butterfly",
-                "stars": 4633,
+                "stars": 4632,
                 "topics": [
                   "bpmn",
                   "butterfly",
@@ -704,7 +704,7 @@
                 "open_issues": 176,
                 "owner": "dagrejs",
                 "repo": "dagre",
-                "stars": 5868,
+                "stars": 5869,
                 "topics": []
               },
               "first_seen": "2026-08-28T05:20:33.220Z"
@@ -725,7 +725,7 @@
                 "open_issues": 98,
                 "owner": "kieler",
                 "repo": "elkjs",
-                "stars": 2920,
+                "stars": 2923,
                 "topics": [
                   "diagram-layout",
                   "graph-layout",
@@ -821,7 +821,7 @@
                 "open_issues": 90,
                 "owner": "graphology",
                 "repo": "graphology",
-                "stars": 1774,
+                "stars": 1775,
                 "topics": [
                   "graph"
                 ]
@@ -911,11 +911,11 @@
                 "id": 26066727,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T18:54:05Z",
-                "open_issues": 2005,
+                "last_commit": "2026-11-29T15:20:52Z",
+                "open_issues": 2013,
                 "owner": "mermaid-js",
                 "repo": "mermaid",
-                "stars": 91301,
+                "stars": 91312,
                 "topics": [
                   "diagrams",
                   "diagrams-as-code",
@@ -996,7 +996,7 @@
                 "open_issues": 1,
                 "owner": "beenotung",
                 "repo": "quick-erd",
-                "stars": 59,
+                "stars": 60,
                 "topics": [
                   "drag-and-drop",
                   "erd",
@@ -1034,7 +1034,7 @@
                 "open_issues": 112,
                 "owner": "thedmd",
                 "repo": "imgui-node-editor",
-                "stars": 4560,
+                "stars": 4561,
                 "topics": [
                   "blueprint",
                   "blueprints",
@@ -1061,8 +1061,8 @@
                 "id": 55835846,
                 "language": "C++",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-23T10:37:46Z",
-                "open_issues": 68,
+                "last_commit": "2026-11-29T20:28:32Z",
+                "open_issues": 62,
                 "owner": "paceholder",
                 "repo": "nodeeditor",
                 "stars": 3731,
@@ -1132,7 +1132,7 @@
             "open_issues": 30,
             "owner": "miroiu",
             "repo": "nodify",
-            "stars": 2019,
+            "stars": 2020,
             "topics": [
               "calculator",
               "controls",
@@ -1324,11 +1324,11 @@
                 "id": 533087958,
                 "language": "Go",
                 "license": "MPL-2.0",
-                "last_commit": "2026-11-28T20:23:31Z",
-                "open_issues": 368,
+                "last_commit": "2026-11-30T02:31:30Z",
+                "open_issues": 359,
                 "owner": "d2lang",
                 "repo": "d2",
-                "stars": 25988,
+                "stars": 25997,
                 "topics": [
                   "developer-tools",
                   "diagramming",
@@ -1366,11 +1366,11 @@
                 "id": 400215964,
                 "language": "TypeScript",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T11:25:14Z",
-                "open_issues": 114,
+                "last_commit": "2026-11-29T22:49:39Z",
+                "open_issues": 98,
                 "owner": "novuhq",
                 "repo": "novu",
-                "stars": 40437,
+                "stars": 40438,
                 "topics": [
                   "agents",
                   "communication",
@@ -1403,8 +1403,8 @@
                 "id": 18950460,
                 "language": "Go",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T22:50:15Z",
-                "open_issues": 80,
+                "last_commit": "2026-11-29T15:19:36Z",
+                "open_issues": 81,
                 "owner": "concourse",
                 "repo": "concourse",
                 "stars": 7945,
@@ -1482,7 +1482,7 @@
                 "open_issues": 91,
                 "owner": "Tracardi",
                 "repo": "tracardi",
-                "stars": 657,
+                "stars": 658,
                 "topics": [
                   "api-first",
                   "cdp",
@@ -1549,11 +1549,11 @@
                 "id": 589831718,
                 "language": "Python",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-29T01:45:13Z",
-                "open_issues": 5664,
+                "last_commit": "2026-11-30T00:12:29Z",
+                "open_issues": 5674,
                 "owner": "Comfy-Org",
                 "repo": "ComfyUI",
-                "stars": 149073,
+                "stars": 149253,
                 "topics": [
                   "ai",
                   "comfy",
@@ -1577,11 +1577,11 @@
                 "id": 1198539,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T21:57:27Z",
+                "last_commit": "2026-11-30T00:03:04Z",
                 "open_issues": 18,
                 "owner": "lutzroeder",
                 "repo": "netron",
-                "stars": 33739,
+                "stars": 33743,
                 "topics": [
                   "ai",
                   "coreml",
@@ -1626,7 +1626,7 @@
                 "open_issues": 48,
                 "owner": "AykutSarac",
                 "repo": "jsoncrack.com",
-                "stars": 44631,
+                "stars": 44633,
                 "topics": [
                   "csv",
                   "diagrams",
@@ -1654,10 +1654,10 @@
                 "language": "JavaScript",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-24T17:20:02Z",
-                "open_issues": 361,
+                "open_issues": 363,
                 "owner": "node-red",
                 "repo": "node-red",
-                "stars": 23895,
+                "stars": 23898,
                 "topics": [
                   "flow-based-programming",
                   "javascript",
@@ -1688,11 +1688,11 @@
                 "id": 589831718,
                 "language": "Python",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-29T01:45:13Z",
-                "open_issues": 5664,
+                "last_commit": "2026-11-30T00:12:29Z",
+                "open_issues": 5674,
                 "owner": "Comfy-Org",
                 "repo": "ComfyUI",
-                "stars": 149073,
+                "stars": 149253,
                 "topics": [
                   "ai",
                   "comfy",
@@ -1720,7 +1720,7 @@
                 "open_issues": 304,
                 "owner": "chaiNNer-org",
                 "repo": "chaiNNer",
-                "stars": 6206,
+                "stars": 6209,
                 "topics": []
               },
               "first_seen": "2026-08-28T05:20:33.220Z"
@@ -1741,7 +1741,7 @@
                 "open_issues": 212,
                 "owner": "DynamoDS",
                 "repo": "Dynamo",
-                "stars": 2060,
+                "stars": 2061,
                 "topics": [
                   "automation",
                   "bim",
@@ -1843,7 +1843,7 @@
                 "open_issues": 11,
                 "owner": "polygonjs",
                 "repo": "polygonjs",
-                "stars": 831,
+                "stars": 832,
                 "topics": [
                   "3d",
                   "3d-engine",
@@ -1938,11 +1938,11 @@
                 "id": 13586541,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-29T01:56:41Z",
+                "last_commit": "2026-11-30T00:40:23Z",
                 "open_issues": 448,
                 "owner": "ossia",
                 "repo": "score",
-                "stars": 2107,
+                "stars": 2108,
                 "topics": [
                   "art",
                   "creative-coding",
@@ -1978,7 +1978,7 @@
                 "open_issues": 37,
                 "owner": "monadgroup",
                 "repo": "axiom",
-                "stars": 706,
+                "stars": 705,
                 "topics": [
                   "c-plus-plus",
                   "demoscene",
@@ -2010,7 +2010,7 @@
                 "id": 1853010,
                 "language": "JavaScript",
                 "license": null,
-                "last_commit": "2026-11-28T07:55:35Z",
+                "last_commit": "2026-11-30T00:37:29Z",
                 "open_issues": 1,
                 "owner": "noflo",
                 "repo": "noflo",
@@ -2064,7 +2064,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T01:59:15.077Z",
+    "last_updated": "2026-11-30T02:40:05.896Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list with resources about node-based UIs",
@@ -2076,7 +2076,7 @@
       "open_issues": 30,
       "owner": "xyflow",
       "repo": "awesome-node-based-uis",
-      "stars": 3710,
+      "stars": 3711,
       "topics": [
         "awesome-list",
         "etl",
