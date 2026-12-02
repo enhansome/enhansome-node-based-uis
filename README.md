@@ -12,19 +12,19 @@ Curators: Christopher, John and Moritz from [React Flow](https://reactflow.dev) 
 
 ### Renderers
 
-* [React Flow](https://github.com/xyflow/xyflow) ⭐ 39,217 | 🐛 133 | 🌐 TypeScript | 📅 2026-11-23 - React library for rendering node-based UIs
-* [Svelte Flow](https://github.com/xyflow/xyflow) ⭐ 39,217 | 🐛 133 | 🌐 TypeScript | 📅 2026-11-23 - Svelte library for rendering node-based UIs
-* [rete](https://github.com/retejs/rete/) ⭐ 12,326 | 🐛 10 | 🌐 TypeScript | 📅 2026-12-01 - Framework for visual programming and node editors
-* [sigma.js](https://github.com/jacomyal/sigma.js) ⭐ 12,262 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-27 - Visualization framework for large graphs
-* [Flowy](https://github.com/alyssaxuu/flowy) ⭐ 12,152 | 🐛 59 | 🌐 JavaScript | 📅 2024-07-13 - Flowchart library
-* [litegraph.js](https://github.com/jagenjo/litegraph.js) ⭐ 8,197 | 🐛 150 | 🌐 JavaScript | 📅 2024-08-01 - A graph node engine and editor
+* [React Flow](https://github.com/xyflow/xyflow) ⭐ 39,243 | 🐛 129 | 🌐 TypeScript | 📅 2026-12-02 - React library for rendering node-based UIs
+* [Svelte Flow](https://github.com/xyflow/xyflow) ⭐ 39,243 | 🐛 129 | 🌐 TypeScript | 📅 2026-12-02 - Svelte library for rendering node-based UIs
+* [rete](https://github.com/retejs/rete/) ⭐ 12,327 | 🐛 10 | 🌐 TypeScript | 📅 2026-12-01 - Framework for visual programming and node editors
+* [sigma.js](https://github.com/jacomyal/sigma.js) ⭐ 12,267 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-27 - Visualization framework for large graphs
+* [Flowy](https://github.com/alyssaxuu/flowy) ⭐ 12,155 | 🐛 59 | 🌐 JavaScript | 📅 2024-07-13 - Flowchart library
+* [litegraph.js](https://github.com/jagenjo/litegraph.js) ⭐ 8,199 | 🐛 150 | 🌐 JavaScript | 📅 2024-08-01 - A graph node engine and editor
 * [vue-flow](https://github.com/bcakmakoglu/vue-flow) ⚠️ Archived - Flowchart component for Vue 3
 * [X6](https://github.com/antvis/X6) ⭐ 6,777 | 🐛 163 | 🌐 TypeScript | 📅 2026-11-30 - Diagramming library that uses SVG and HTML
-* [butterfly](https://github.com/alibaba/butterfly) ⭐ 4,632 | 🐛 171 | 🌐 JavaScript | 📅 2024-05-20 - Renderer for interactive diagrams and flowcharts
+* [butterfly](https://github.com/alibaba/butterfly) ⭐ 4,631 | 🐛 171 | 🌐 JavaScript | 📅 2024-05-20 - Renderer for interactive diagrams and flowcharts
 * [beautiful-react-diagrams](https://github.com/beautifulinteractions/beautiful-react-diagrams) ⭐ 2,723 | 🐛 62 | 🌐 JavaScript | 📅 2022-12-12 - React components and hooks to build diagrams
 * [react-digraph](https://github.com/uber/react-digraph) ⭐ 2,637 | 🐛 91 | 🌐 JavaScript | 📅 2023-09-05 - A library for creating directed graph editors
 * [reaflow](https://github.com/reaviz/reaflow) ⭐ 2,493 | 🐛 89 | 🌐 TypeScript | 📅 2025-06-04 - React library for building workflow editors
-* [baklavajs](https://github.com/newcat/baklavajs) ⭐ 2,101 | 🐛 29 | 🌐 TypeScript | 📅 2026-10-23 - Graph/node editor for VueJs
+* [baklavajs](https://github.com/newcat/baklavajs) ⭐ 2,102 | 🐛 29 | 🌐 TypeScript | 📅 2026-10-23 - Graph/node editor for VueJs
 * [nodl](https://github.com/emilwidlund/nodl) ⭐ 1,743 | 🐛 6 | 🌐 TypeScript | 📅 2024-07-01 - Framework for computational node graphs
 * [Sequential Workflow Designer](https://github.com/nocode-js/sequential-workflow-designer) ⭐ 1,487 | 🐛 1 | 🌐 TypeScript | 📅 2026-09-24 - Workflow builder component for any JavaScript framework
 * [ngx-graph](https://github.com/swimlane/ngx-graph) ⭐ 996 | 🐛 114 | 🌐 TypeScript | 📅 2026-07-29 - Graph visualization library for Angular
@@ -44,8 +44,8 @@ Curators: Christopher, John and Moritz from [React Flow](https://reactflow.dev) 
 
 ### Layouting
 
-* [dagrejs](https://github.com/dagrejs/dagre) ⭐ 5,870 | 🐛 176 | 🌐 TypeScript | 📅 2026-11-24 - Directed graph layout algorithms for Javascript
-* [elkjs](https://github.com/kieler/elkjs) ⭐ 2,927 | 🐛 98 | 🌐 JavaScript | 📅 2026-11-25 - A port of the Java ELK layouting library to Javascript
+* [dagrejs](https://github.com/dagrejs/dagre) ⭐ 5,873 | 🐛 176 | 🌐 TypeScript | 📅 2026-11-24 - Directed graph layout algorithms for Javascript
+* [elkjs](https://github.com/kieler/elkjs) ⭐ 2,932 | 🐛 98 | 🌐 JavaScript | 📅 2026-11-25 - A port of the Java ELK layouting library to Javascript
 * [d3-force](https://github.com/d3/d3-force) ⭐ 2,017 | 🐛 23 | 🌐 JavaScript | 📅 2026-11-21 - Library for creating interactive force directed graphs
 * [springy](https://github.com/dhotson/springy) ⭐ 1,881 | 🐛 29 | 🌐 JavaScript | 📅 2024-06-06 - Force directed graph layouts
 * [d3-hierarchy](https://github.com/d3/d3-hierarchy) ⭐ 1,283 | 🐛 23 | 🌐 JavaScript | 📅 2026-11-03 - Helpers and algorithms for working with hierarchical graphs
@@ -54,14 +54,14 @@ Curators: Christopher, John and Moritz from [React Flow](https://reactflow.dev) 
 
 ### Graph Utilities
 
-* [graphology](https://github.com/graphology/graphology) ⭐ 1,775 | 🐛 90 | 🌐 JavaScript | 📅 2026-11-10 - Utilities and algorithms for all kinds of graphs
-* [graphlib](https://github.com/dagrejs/graphlib) ⭐ 1,752 | 🐛 40 | 🌐 TypeScript | 📅 2026-11-24 - Helpers for directed graphs in JS
+* [graphology](https://github.com/graphology/graphology) ⭐ 1,777 | 🐛 90 | 🌐 JavaScript | 📅 2026-11-10 - Utilities and algorithms for all kinds of graphs
+* [graphlib](https://github.com/dagrejs/graphlib) ⭐ 1,753 | 🐛 40 | 🌐 TypeScript | 📅 2026-11-24 - Helpers for directed graphs in JS
 * [behave-graph](https://github.com/bhouston/behave-graph) ⭐ 340 | 🐛 23 | 🌐 TypeScript | 📅 2023-11-29 - Extensible behaviour-graph execution engine
   * [behave-flow](https://github.com/beeglebug/behave-flow) ⭐ 89 | 🐛 6 | 🌐 TypeScript | 📅 2022-11-10 - UI for behave-graph using react-flow
 
 ### Misc
 
-* [mermaid](https://github.com/mermaid-js/mermaid) ⭐ 91,318 | 🐛 2,021 | 🌐 TypeScript | 📅 2026-12-01 - Flowchart and sequence diagrams generation
+* [mermaid](https://github.com/mermaid-js/mermaid) ⭐ 91,329 | 🐛 2,032 | 🌐 TypeScript | 📅 2026-12-02 - Flowchart and sequence diagrams generation
 * [flume](https://github.com/chrisjpatty/flume) ⭐ 1,631 | 🐛 91 | 🌐 TypeScript | 📅 2026-04-12 - Business logic graph editor
 * [pintora](https://github.com/hikerpig/pintora) ⭐ 1,282 | 🐛 44 | 🌐 TypeScript | 📅 2026-12-01 - Text-to-diagrams library
 * [quick-erd](https://github.com/beenotung/quick-erd) ⭐ 60 | 🐛 1 | 🌐 TypeScript | 📅 2026-10-02 - Generate entity-relationship diagrams (ERD) from text, and reverse engineer ERD text from live database
@@ -70,21 +70,21 @@ Curators: Christopher, John and Moritz from [React Flow](https://reactflow.dev) 
 
 ### Renderers
 
-* [node-editor](https://github.com/thedmd/imgui-node-editor) ⭐ 4,560 | 🐛 112 | 🌐 C++ | 📅 2026-10-26 - Node Editor built using dear imgui
-* [nodeeditor](https://github.com/paceholder/nodeeditor) ⭐ 3,731 | 🐛 59 | 🌐 C++ | 📅 2026-12-01 - Dataflow programming framework
+* [node-editor](https://github.com/thedmd/imgui-node-editor) ⭐ 4,561 | 🐛 112 | 🌐 C++ | 📅 2026-10-26 - Node Editor built using dear imgui
+* [nodeeditor](https://github.com/paceholder/nodeeditor) ⭐ 3,733 | 🐛 60 | 🌐 C++ | 📅 2026-12-02 - Dataflow programming framework
 * [imnodes](https://github.com/Nelarius/imnodes) ⭐ 2,507 | 🐛 60 | 🌐 C++ | 📅 2026-10-17 - Node editor for dear imgui
 * [graphviz](https://graphviz.org/) - Graph visualization software
 
 ## .NET Libraries
 
-* [nodify](https://github.com/miroiu/nodify) ⭐ 2,021 | 🐛 30 | 🌐 C# | 📅 2026-11-07 - A collection of WPF controls for node based editors designed for MVVM.
+* [nodify](https://github.com/miroiu/nodify) ⭐ 2,021 | 🐛 27 | 🌐 C# | 📅 2026-12-02 - A collection of WPF controls for node based editors designed for MVVM.
 * [Blazor.Diagrams](https://github.com/Blazor-Diagrams/Blazor.Diagrams) ⭐ 1,419 | 🐛 129 | 🌐 C# | 📅 2026-11-21 - A fully customizable and extensible all-purpose diagrams library for Blazor.
 * [NodeNetwork](https://github.com/Wouterdek/NodeNetwork) ⭐ 962 | 🐛 21 | 🌐 C# | 📅 2026-04-14 - A C# library with a WPF node editor component based on ReactiveUI.
 * [STNodeEditor](https://github.com/DebugST/STNodeEditor) ⭐ 891 | 🐛 22 | 🌐 C# | 📅 2026-08-10 - A node editor based in Windows Forms and GDI that offers extensive properties and events for streamlined data interaction between nodes.
 
 ## Rust Libraries
 
-* [egui-snarl](https://github.com/zakarumych/egui-snarl) ⭐ 614 | 🐛 45 | 🌐 Rust | 📅 2026-11-26 - Crate for creating and manipulating node-graph UIs
+* [egui-snarl](https://github.com/zakarumych/egui-snarl) ⭐ 615 | 🐛 45 | 🌐 Rust | 📅 2026-11-26 - Crate for creating and manipulating node-graph UIs
 * [egui\_node\_graph](https://github.com/setzer22/egui_node_graph) - Node applications using egui
 
 ## Swift Libraries
@@ -95,14 +95,14 @@ Curators: Christopher, John and Moritz from [React Flow](https://reactflow.dev) 
 
 ### Diagramming
 
-* [d2](https://github.com/terrastruct/d2) ⭐ 26,004 | 🐛 316 | 🌐 Go | 📅 2026-12-01 - Scripting language that turns text to diagrams
+* [d2](https://github.com/terrastruct/d2) ⭐ 26,011 | 🐛 282 | 🌐 Go | 📅 2026-12-02 - Scripting language that turns text to diagrams
 
 ## Applications
 
 ### Workflow & Automation
 
-* [novu](https://github.com/novuhq/novu) ⭐ 40,444 | 🐛 100 | 🌐 TypeScript | 📅 2026-12-01 - Notification infrastructure for developers \[OSS]
-* [Concourse CI](https://github.com/concourse/concourse/) ⭐ 7,945 | 🐛 79 | 🌐 Go | 📅 2026-12-01 - Container-based continuous thing-doer \[OSS]
+* [novu](https://github.com/novuhq/novu) ⭐ 40,458 | 🐛 95 | 🌐 TypeScript | 📅 2026-12-02 - Notification infrastructure for developers \[OSS]
+* [Concourse CI](https://github.com/concourse/concourse/) ⭐ 7,945 | 🐛 82 | 🌐 Go | 📅 2026-12-02 - Container-based continuous thing-doer \[OSS]
 * [Kuwala](https://github.com/kuwala-io/kuwala) ⭐ 809 | 🐛 22 | 🌐 JavaScript | 📅 2022-08-10 - Data Pipelines for BI analysists \[OSS]
 * [Tracardi](https://github.com/tracardi/tracardi) ⭐ 658 | 🐛 91 | 🌐 Python | 📅 2026-09-22 - Customer Journey Automation tool \[OSS]
 * [Proxeus](https://github.com/ProxeusApp/proxeus-core) ⚠️ Archived - Workflow builder for secure documents and more \[OSS]
@@ -129,8 +129,8 @@ Curators: Christopher, John and Moritz from [React Flow](https://reactflow.dev) 
 
 ### AI
 
-* [ComfyUI](https://github.com/comfyanonymous/ComfyUI) ⭐ 149,441 | 🐛 5,684 | 🌐 Python | 📅 2026-12-01 - Stable Diffusion GUI
-* [Netron](https://github.com/lutzroeder/netron) ⭐ 33,752 | 🐛 18 | 🌐 JavaScript | 📅 2026-11-30 - Visualizer for machine learning models
+* [ComfyUI](https://github.com/comfyanonymous/ComfyUI) ⭐ 149,634 | 🐛 5,693 | 🌐 Python | 📅 2026-12-02 - Stable Diffusion GUI
+* [Netron](https://github.com/lutzroeder/netron) ⭐ 33,756 | 🐛 18 | 🌐 JavaScript | 📅 2026-12-02 - Visualizer for machine learning models
 * [Cellulose](https://www.cellulose.ai) - Machine Learning Model visualizer and optimization tool
 * [CraftGen](https://craftgen.ai) - Visually build and orchestrate powerful AI agents.
 
@@ -150,8 +150,8 @@ Curators: Christopher, John and Moritz from [React Flow](https://reactflow.dev) 
 
 ### Data Processing
 
-* [jsoncrack](https://github.com/AykutSarac/jsoncrack.com) ⭐ 44,634 | 🐛 48 | 🌐 TypeScript | 📅 2026-11-25 - JSON data visualizer
-* [node-red](https://github.com/node-red/node-red) ⭐ 23,907 | 🐛 364 | 🌐 JavaScript | 📅 2026-11-24 - Low-code programming for event-driven applications \[OSS]
+* [jsoncrack](https://github.com/AykutSarac/jsoncrack.com) ⭐ 44,659 | 🐛 48 | 🌐 TypeScript | 📅 2026-11-25 - JSON data visualizer
+* [node-red](https://github.com/node-red/node-red) ⭐ 23,915 | 🐛 371 | 🌐 JavaScript | 📅 2026-11-24 - Low-code programming for event-driven applications \[OSS]
 * [Cascade](https://www.cascade.io/) - Data transformation and visualization
 * [CodeNect](https://flamendless.itch.io/codenect) - Visual Programming Software that transpiles to C
 * [Datablocks](https://datablocks.pro) - Data transformation and visualization
@@ -166,14 +166,14 @@ Curators: Christopher, John and Moritz from [React Flow](https://reactflow.dev) 
 
 ### 3D & Visuals
 
-* [ComfyUI](https://github.com/comfyanonymous/ComfyUI) ⭐ 149,441 | 🐛 5,684 | 🌐 Python | 📅 2026-12-01 - Design and execute advanced Stable Diffusion pipelines for AI image generation \[OSS]
-* [Chainner](https://github.com/chaiNNer-org/chaiNNer) ⭐ 6,209 | 🐛 304 | 🌐 Python | 📅 2026-11-13 - Image processing GUI \[OSS]
-* [Dynamo](https://github.com/DynamoDS/Dynamo) ⭐ 2,064 | 🐛 214 | 🌐 HTML | 📅 2026-12-01 - Open Source Graphical Programming for Design \[OSS]
+* [ComfyUI](https://github.com/comfyanonymous/ComfyUI) ⭐ 149,634 | 🐛 5,693 | 🌐 Python | 📅 2026-12-02 - Design and execute advanced Stable Diffusion pipelines for AI image generation \[OSS]
+* [Chainner](https://github.com/chaiNNer-org/chaiNNer) ⭐ 6,212 | 🐛 304 | 🌐 Python | 📅 2026-11-13 - Image processing GUI \[OSS]
+* [Dynamo](https://github.com/DynamoDS/Dynamo) ⭐ 2,064 | 🐛 217 | 🌐 HTML | 📅 2026-12-02 - Open Source Graphical Programming for Design \[OSS]
 * [Protongraph](https://github.com/protongraph/protongraph) ⭐ 1,756 | 🐛 31 | 🌐 GDScript | 📅 2023-11-23 - Procedural content generation \[OSS]
 * [Mixture](https://github.com/alelievr/Mixture) ⭐ 1,372 | 🐛 18 | 🌐 C# | 📅 2026-06-08 - Unity plugin to create textures in realtime \[OSS]
-* [Gaffer](https://github.com/GafferHQ/gaffer) ⭐ 1,117 | 🐛 374 | 🌐 Python | 📅 2026-12-01 - Application for lookdev, lighting and automation \[OSS]
+* [Gaffer](https://github.com/GafferHQ/gaffer) ⭐ 1,116 | 🐛 374 | 🌐 Python | 📅 2026-12-02 - Application for lookdev, lighting and automation \[OSS]
 * [Polygonjs](https://github.com/polygonjs/polygonjs) ⭐ 832 | 🐛 11 | 🌐 TypeScript | 📅 2026-08-08 - WebGL design tool \[OSS]
-* [Nodebox](https://github.com/nodebox/nodebox) ⭐ 795 | 🐛 175 | 🌐 Java | 📅 2026-11-04 - App for visualization and generative design \[OSS]
+* [Nodebox](https://github.com/nodebox/nodebox) ⭐ 795 | 🐛 175 | 🌐 Java | 📅 2026-12-02 - App for visualization and generative design \[OSS]
 * [Cascade](https://github.com/ttddee/Cascade) ⚠️ Archived - Image editor \[OSS]
 * [Plantarium](https://plant.max-richter.dev) - Procedural browser-based plant modelling \[OSS]
 * [Alma](https://www.alma.sh/) - Digital playground for visual experiences
@@ -194,7 +194,7 @@ Curators: Christopher, John and Moritz from [React Flow](https://reactflow.dev) 
 
 ### Audio
 
-* [Ossia score](https://github.com/ossia/score) ⭐ 2,110 | 🐛 447 | 🌐 C++ | 📅 2026-12-01 - Sequencer for audio-visual artists \[OSS]
+* [Ossia score](https://github.com/ossia/score) ⭐ 2,111 | 🐛 443 | 🌐 C++ | 📅 2026-12-02 - Sequencer for audio-visual artists \[OSS]
 * [Axiom](https://github.com/monadgroup/axiom) ⚠️ Archived - Realtime audio synthesizer \[OSS]
 * [Audio Hijack](https://rogueamoeba.com/audiohijack/) - Audio recording and routing for macOS
 * [Audulus](https://audulus.com) - Modular synthesizer and DSP environment
@@ -207,8 +207,8 @@ Curators: Christopher, John and Moritz from [React Flow](https://reactflow.dev) 
 
 ### Scripting
 
-* [noflo](https://github.com/noflo/noflo/) ⭐ 3,556 | 🐛 1 | 🌐 JavaScript | 📅 2026-11-30 - Flow-based programming for Javascript \[OSS]
-* [PyFlow](https://github.com/wonderworks-software/PyFlow) ⭐ 3,205 | 🐛 21 | 🌐 Python | 📅 2025-09-02 - Visual scripting framework for python \[OSS]
+* [noflo](https://github.com/noflo/noflo/) ⭐ 3,556 | 🐛 1 | 🌐 JavaScript | 📅 2026-12-02 - Flow-based programming for Javascript \[OSS]
+* [PyFlow](https://github.com/wonderworks-software/PyFlow) ⭐ 3,204 | 🐛 21 | 🌐 Python | 📅 2025-09-02 - Visual scripting framework for python \[OSS]
 * [flojoy](https://www.flojoy.ai/) - No code Python programming
 * [Natto](https://natto.dev/) - Javascript environment
 * [Ryven](https://ryven.org/) - Visual scripting for python \[OSS]
@@ -220,4 +220,4 @@ Curators: Christopher, John and Moritz from [React Flow](https://reactflow.dev) 
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
